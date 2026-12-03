@@ -1,0 +1,24 @@
+# GitHub Actions：每次 push 程式碼到 GitHub，就自動執行全部測試
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取得程式碼
+        uses: actions/checkout@v4
+
+      - name: 安裝 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝測試套件
+        run: pip install -r requirements.txt
+
+      - name: 執行測試
+        run: python -m pytest -v

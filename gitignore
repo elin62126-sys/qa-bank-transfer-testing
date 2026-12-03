@@ -1,0 +1,11 @@
+# Python 執行時自動產生的暫存檔
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 虛擬環境
+venv/
+.venv/
+
+# 本機產生的測試報告（作品集用截圖展示）
+report/
