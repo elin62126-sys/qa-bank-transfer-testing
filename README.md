@@ -23,7 +23,11 @@
 
 **第一輪：自動化測試抓到 2 個缺陷**
 
-![第一輪測試結果](images/01_first_run.png)
+![第一輪測試結果 1](images/01_first_run.png)
+
+![第一輪測試結果 2](images/01_first_run_2.png)
+
+![第一輪測試結果 3](images/01_first_run_3.png)
 
 **回歸測試：修正後全部通過**
 
